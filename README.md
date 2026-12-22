@@ -1,5 +1,7 @@
 # Fairness of face verification on Balanced Faces in the Wild
 
+[![DOI](https://zenodo.org/badge/1506405721.svg)](https://doi.org/10.5281/zenodo.25538568)
+
 Code and results for the paper
 
 > W. Sullivan, I. Fonua and S. Latifi, "Algorithmic Bias, Parity Metrics, and

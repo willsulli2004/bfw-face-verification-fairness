@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or these results, please cite them as below."
 title: "Algorithmic bias, parity metrics, and fairness remediation in biometric datasets: code and results"
 type: software
+doi: 10.5281/zenodo.25538568
 authors:
   - family-names: Sullivan
     given-names: William
