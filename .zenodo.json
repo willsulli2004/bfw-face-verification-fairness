@@ -1,0 +1,12 @@
+{
+  "title": "Algorithmic bias, parity metrics, and fairness remediation in biometric datasets: code and results",
+  "upload_type": "software",
+  "description": "Code and result files for the paper \"Algorithmic Bias, Parity Metrics, and Fairness Remediation in Biometric Datasets\" (submitted to Electronics, MDPI): fairness metrics, subject-level bootstrap intervals, permutation tests and post-hoc remediation for face verification on the Balanced Faces in the Wild (BFW) dataset with four embedding models. The BFW data is not included.",
+  "creators": [
+    {"name": "Sullivan, William", "affiliation": "University of Nevada, Las Vegas"},
+    {"name": "Fonua, Ilaisaane", "affiliation": "University of Nevada, Las Vegas"},
+    {"name": "Latifi, Shahram", "affiliation": "University of Nevada, Las Vegas"}
+  ],
+  "license": "MIT",
+  "keywords": ["face verification", "demographic fairness", "algorithmic bias", "equalized odds", "biometrics", "Balanced Faces in the Wild"]
+}

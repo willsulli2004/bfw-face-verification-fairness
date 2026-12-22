@@ -1,0 +1,9 @@
+# Python 3.14. Versions of the environment the results were produced in.
+numpy==2.4.6
+pandas==3.0.3
+scikit-learn==1.9.0
+imbalanced-learn==0.14.2
+# Figures only (src/figures.py)
+matplotlib==3.11.2
+# Tests
+pytest

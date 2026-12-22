@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Algorithmic bias, parity metrics, and fairness remediation in biometric datasets: code and results"
+type: software
+authors:
+  - family-names: Sullivan
+    given-names: William
+    affiliation: "Department of Electrical and Computer Engineering, University of Nevada, Las Vegas"
+  - family-names: Fonua
+    given-names: Ilaisaane
+    affiliation: "Department of Electrical and Computer Engineering, University of Nevada, Las Vegas"
+  - family-names: Latifi
+    given-names: Shahram
+    affiliation: "Department of Electrical and Computer Engineering, University of Nevada, Las Vegas"
+repository-code: "https://github.com/willsulli2004/bfw-face-verification-fairness"
+license: MIT
+keywords:
+  - face verification
+  - demographic fairness
+  - algorithmic bias
+  - equalized odds
+  - biometrics
+  - Balanced Faces in the Wild
